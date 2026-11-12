@@ -1,0 +1,115 @@
+PASS No nickname option on join screen
+PASS No Skip for now button
+PASS Verified account shown on join screen
+PASS Account email pre-filled
+PASS Cannot join without email or phone
+PASS Phone number is checked
+PASS Unverified visitor sees warning
+PASS Unverified visitor cannot join
+PASS Host can choose organizer
+PASS Settings saved
+PASS Invite tab shows link
+PASS Header shows party name
+PASS wil: organizer option disabled for guest
+PASS mon: organizer option disabled for guest
+PASS joe: organizer option disabled for guest
+PASS Guest goes straight to party (no photo step)
+PASS Guests see party name from settings
+PASS Randomizer hidden for guests
+PASS Party setup hidden for guests
+PASS Verified tick shown for guests
+PASS Host sees 4 participants
+PASS Guest sees 4 participants
+PASS Guest nav click does not change stage for host
+PASS Guest sees "organizer controls" message
+PASS wil: profile shows 3 photo slots (organizer setting)
+PASS wil: photo uploaded and previewed
+PASS wil: email prefilled in profile
+PASS wil: gift rules shown (cash, 1000)
+PASS mon: profile shows 3 photo slots (organizer setting)
+PASS mon: photo uploaded and previewed
+PASS mon: phone prefilled in profile
+PASS mon: contact saved
+PASS mon: gift rules shown (cash, 1000)
+PASS joe: profile shows 3 photo slots (organizer setting)
+PASS joe: photo uploaded and previewed
+PASS joe: gift rules shown (cash, 1000)
+PASS Contact details never sent to others
+PASS Chat reaches host
+PASS Chat HTML shown as text, not run
+PASS Guests follow host to Sharing
+PASS Guests cannot see Pick/Timer buttons
+PASS Guests cannot tick done boxes
+PASS Next in order picks first guest
+PASS Speaker Wilbert shown to all guests
+PASS Wilbert photo shows on stage for guests
+PASS Caption shown
+PASS Timer counts from 1:00 (organizer set 1 min)
+PASS Tick syncs to guests
+PASS Stage hides matches
+PASS Everyone sees a private match
+PASS Nobody drew themselves
+PASS Each person receives exactly one gift
+PASS Match shows cash rule
+PASS Question reaches guests
+PASS Host sees Monica answering first
+PASS Wilbert next in line (Space key works)
+PASS Score syncs
+PASS Guesser does not see the word
+PASS Word not on main stage
+PASS Others can peek the word
+PASS Peek hides on release
+PASS Word revealed after round
+PASS All 30 items called
+PASS Monica can call BINGO after a line
+PASS Host sees BINGO! Monica
+PASS Host sees guests who are ready
+PASS Guests see Wilbert's statements
+PASS Votes counted
+PASS Reveal: Monica spotted the lie
+PASS Clash word shown after countdown
+PASS Player answered with arrow key and got ✓
+PASS Bring me prompt syncs
+PASS Guests cannot spin
+PASS Prize name shows to guests while spinning
+PASS Raffle winner same for everyone
+PASS Winner line names the prize
+PASS Remove takes winner out of the raffle
+PASS Winners list shows prize
+PASS Keep leaves winner in the raffle
+PASS Add back works
+PASS Host sees 100 participants
+PASS Guests see 100 too
+PASS Raffle pool is 100
+PASS 100-person spin picks one winner, same for all
+PASS Wheel hides tiny labels above 24 people
+PASS Main stage with 100 tiles renders fast (<300 ms)
+PASS Chat from 100 people still works
+PASS Participants drop back to 4 when guests leave
+PASS Custom award category present
+PASS Votes reach host (3 per category)
+PASS Award reveal syncs to guests
+PASS Kind words on everyone's stage
+PASS Wilbert's profile shows note for him
+PASS Late joiner lands on current stage (Kind words)
+PASS Late joiner sees saved notes
+PASS Late joiner sees 5 participants
+PASS Wrap-up shows champions
+PASS Wrap-up keeps gift pairs secret
+PASS Wrap-up lists raffle winners
+PASS Recap saved
+PASS No injected script ran anywhere
+PASS Shared data per person under 4 KB
+PASS Joey name shown as text
+PASS Long chat spam stays under limit
+PASS Leave clears personal data on device
+PASS After leave, sign-in shows
+PASS Host sees Monica gone
+PASS No script errors (x)
+PASS No script errors (jess)
+PASS No script errors (wil)
+PASS No script errors (mon)
+PASS No script errors (joe)
+PASS No script errors (chan)
+
+SUMMARY 113 pass 0 fail

@@ -1,0 +1,8 @@
+.venv/
+.run/
+supabase/.temp/
+supabase/.branches/
+.env*
+*.png
+!tests/test_blob.png
+__pycache__/
