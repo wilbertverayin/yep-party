@@ -6,3 +6,4 @@ supabase/.branches/
 *.png
 !tests/test_blob.png
 __pycache__/
+!og-image.png

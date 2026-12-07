@@ -1,0 +1,12 @@
+# YEP!
+
+> YEP! is a live online year-end party room where guests join by link or QR code, share photos, draw gifts, play games and chat.
+
+For friends, families and teams hosting a year-end party online. Guests sign in with Google and must accept a privacy notice. Organizers set the photo count, timer, gift rules and games. Party data is deleted within 30 days after the party.
+
+## Pages
+- [YEP!](https://yep.vercodex.com/): The party room. Sign in with Google to join or organize.
+- [Privacy notice](https://yep.vercodex.com/privacy.html): What is collected, who sees it, where it is stored and how long it is kept.
+
+## Related
+- [Vercodex](https://vercodex.com/): The small-app studio that makes YEP!.
